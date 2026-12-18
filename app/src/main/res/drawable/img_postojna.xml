@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Warm ochre-stone cavern -->
+    <path android:pathData="M0,0 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:centerX="180" android:centerY="132" android:gradientRadius="200" android:type="radial">
+                <item android:color="#A67E56" android:offset="0.0" />
+                <item android:color="#5A4535" android:offset="0.5" />
+                <item android:color="#231F1C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#EFE1C6" android:fillAlpha="0.16" android:pathData="M180,34 L108,198 H252 Z" />
+    <path android:fillColor="#2D2824" android:fillAlpha="0.72" android:pathData="M0,0 H360 V240 H304 Q292,56 180,56 Q68,56 56,240 H0 Z" />
+    <path android:fillColor="#443D37" android:pathData="M0,0 H360 V30 L330,96 L304,34 L274,108 L248,38 L220,92 L196,28 L164,98 L136,36 L106,90 L76,30 L46,96 L18,40 L0,60 Z" />
+    <path android:fillColor="#1C2224" android:pathData="M0,198 H360 V240 H0 Z" />
+    <path android:fillColor="#C9A87A" android:fillAlpha="0.3" android:pathData="M132,212 H228 V215 H132 Z M154,224 H206 V226 H154 Z" />
+    <path android:fillColor="#302B27" android:pathData="M0,208 L34,142 L66,194 L98,138 L130,202 L228,202 L262,134 L296,196 L332,144 L360,200 L360,210 L0,210 Z" />
+    <!-- Iconic pale limestone Briljant stalagmite -->
+    <path android:fillColor="#EFECE4" android:pathData="M169,200 L176,102 Q180,88 184,102 L191,200 Z" />
+    <path android:fillColor="#D4C7B2" android:pathData="M180,94 L184,102 L191,200 H180 Z" />
+</vector>

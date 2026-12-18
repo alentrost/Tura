@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Soft dusk blue-sand sky -->
+    <path android:pathData="M0,0 H360 V182 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="182" android:type="linear">
+                <item android:color="#3B4D68" android:offset="0.0" />
+                <item android:color="#8895A8" android:offset="0.58" />
+                <item android:color="#DFC4A8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Castle Hill -->
+    <path android:fillColor="#3A5248" android:pathData="M74,158 Q180,74 286,158 Z" />
+    <!-- Ljubljana Castle -->
+    <path android:fillColor="#F4F1EA" android:pathData="M142,88 H218 V120 H142 Z" />
+    <path android:fillColor="#E3DFD6" android:pathData="M172,58 H188 V92 H172 Z" />
+    <path android:fillColor="#A45440" android:pathData="M169,58 L180,42 L191,58 Z M139,88 L156,78 L172,88 Z M188,88 L204,78 L221,88 Z" />
+    <!-- Pastel Old Town facades -->
+    <path android:fillColor="#EFE6D5" android:pathData="M18,130 H66 V182 H18 Z M234,126 H284 V182 H234 Z" />
+    <path android:fillColor="#DFC2B4" android:pathData="M70,118 H122 V182 H70 Z" />
+    <path android:fillColor="#D4DCE0" android:pathData="M288,134 H342 V182 H288 Z" />
+    <path android:fillColor="#A95944" android:pathData="M14,130 L42,108 L70,130 Z M66,118 L96,96 L126,118 Z M230,126 L259,104 L288,126 Z M284,134 L315,112 L346,134 Z" />
+    <path android:fillColor="#EFE1B2" android:pathData="M30,144 H38 V156 H30 Z M46,144 H54 V156 H46 Z M84,134 H94 V148 H84 Z M102,134 H112 V148 H102 Z M248,142 H258 V154 H248 Z M266,142 H276 V154 H266 Z M304,148 H314 V160 H304 Z" />
+    <!-- Ljubljanica River -->
+    <path android:pathData="M0,182 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="182" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#5B7C88" android:offset="0.0" />
+                <item android:color="#344B56" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Plecnik's Triple Bridge -->
+    <path android:fillColor="#F4F1EA" android:pathData="M116,172 H244 V188 H116 Z" />
+    <path android:fillColor="#486470" android:pathData="M132,188 A16,12 0 0,1 164,188 Z M196,188 A16,12 0 0,1 228,188 Z" />
+    <path android:fillColor="#EFE1B2" android:fillAlpha="0.32" android:pathData="M30,202 H56 V205 H30 Z M84,210 H114 V213 H84 Z M248,204 H276 V207 H248 Z" />
+</vector>

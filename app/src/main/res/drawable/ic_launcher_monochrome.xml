@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Three-peak mountain with compass diamond cutout matching uploaded emblem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M28,70 L42,49 L46,54 L54,41 L62,54 L66,49 L80,70 Z M54,48 L50.5,57.5 L54,67 L57.5,57.5 Z" />
+    <!-- Inner horizontal diamond in compass center -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50.8,57.5 L54,55.8 L57.2,57.5 L54,59.2 Z" />
+    <!-- Sun dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62.5,37.8 A2.9,2.9 0 1,1 62.49,37.8 Z" />
+</vector>

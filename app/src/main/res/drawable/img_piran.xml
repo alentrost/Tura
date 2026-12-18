@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Warm Mediterranean linen sunset -->
+    <path android:pathData="M0,0 H360 V164 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="164" android:type="linear">
+                <item android:color="#6D879A" android:offset="0.0" />
+                <item android:color="#C7B6A3" android:offset="0.58" />
+                <item android:color="#EBD3B4" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#F4E3C1" android:pathData="M68,112 A21,21 0 1,1 67.99,112 Z" />
+    <!-- Muted Adriatic sea -->
+    <path android:pathData="M0,158 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="158" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#4C7182" android:offset="0.0" />
+                <item android:color="#284252" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#EFE1C6" android:fillAlpha="0.38" android:pathData="M44,176 H92 V179 H44 Z M52,190 H84 V193 H52 Z M58,206 H78 V208 H58 Z" />
+    <!-- Piran stone seawall & Venetian houses -->
+    <path android:fillColor="#DFDBD2" android:pathData="M118,162 L142,142 H360 V166 Z" />
+    <path android:fillColor="#F3ECE0" android:pathData="M150,124 H186 V158 H150 Z M228,116 H268 V158 H228 Z M310,122 H354 V158 H310 Z" />
+    <path android:fillColor="#E5D4BE" android:pathData="M186,118 H228 V158 H186 Z M268,110 H310 V158 H268 Z" />
+    <path android:fillColor="#B96548" android:pathData="M146,124 L168,108 L190,124 Z M182,118 L207,100 L232,118 Z M224,116 L248,98 L272,116 Z M264,110 L289,94 L314,110 Z M306,122 L332,106 L358,122 Z" />
+    <!-- St. George Bell Tower -->
+    <path android:fillColor="#F7F4EE" android:pathData="M242,46 H258 V112 H242 Z" />
+    <path android:fillColor="#DCD6CA" android:pathData="M252,46 H258 V112 H252 Z" />
+    <path android:fillColor="#A45440" android:pathData="M239,46 L250,20 L261,46 Z" />
+    <path android:fillColor="#3A424A" android:pathData="M247,58 H253 V70 H247 Z" />
+    <!-- Sailboat -->
+    <path android:fillColor="#F7F5F0" android:pathData="M78,164 L94,132 L94,164 Z M97,164 L108,144 L97,164 Z" />
+    <path android:fillColor="#2E3B46" android:pathData="M74,166 H112 L106,172 H80 Z" />
+</vector>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_background">#121211</color>
+    <color name="surface_card">#1A1A18</color>
+    <color name="surface_variant">#232320</color>
+    <color name="surface_elevated">#1E1E1B</color>
+    <color name="text_primary">#F2F1ED</color>
+    <color name="text_secondary">#9E9C95</color>
+    <color name="text_tertiary">#6F6E68</color>
+    <color name="divider_color">#2A2A26</color>
+    <color name="card_stroke_light">#2A2A26</color>
+
+    <color name="cat_nature_badge">#7BB5A5</color>
+    <color name="cat_cities_badge">#8DA4C7</color>
+    <color name="cat_culinary_badge">#D4937A</color>
+
+    <color name="type_family_bg">#242421</color>
+    <color name="type_family_text">#CFCDC6</color>
+    <color name="type_active_bg">#1B2D28</color>
+    <color name="type_active_text">#95C9BA</color>
+    <color name="type_cultural_bg">#2D211C</color>
+    <color name="type_cultural_text">#DBA28B</color>
+
+    <color name="favorite_gold">#D6A558</color>
+    <color name="danger_red">#E5736B</color>
+    <color name="danger_bg">#331B1A</color>
+    <color name="toolbar_bg_color">#121211</color>
+    <color name="toolbar_text_color">#F2F1ED</color>
+    <color name="toolbar_tab_unselected">#7A7872</color>
+    <color name="fab_bg_color">#F2F1ED</color>
+    <color name="fab_icon_color">#121211</color>
+    <color name="chip_selected_bg">#F2F1ED</color>
+    <color name="chip_selected_text">#121211</color>
+    <color name="chip_unselected_bg">#21211E</color>
+    <color name="chip_unselected_text">#C4C2BA</color>
+    <color name="ink_button_bg">#F2F1ED</color>
+    <color name="ink_button_text">#121211</color>
+    <color name="drawer_header_bg">#181816</color>
+</resources>

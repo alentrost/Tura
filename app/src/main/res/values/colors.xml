@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Quiet Editorial Monochrome + Deep Alpine Pine Accent -->
+    <color name="brand_primary">#1B433C</color>
+    <color name="brand_primary_dark">#13312C</color>
+    <color name="brand_primary_container">#E8F0EE</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_on_primary_container">#13312C</color>
+
+    <!-- Understated Stone Secondary (for Drawer Active Pill & Subtle Tonal Controls) -->
+    <color name="brand_secondary">#171717</color>
+    <color name="brand_secondary_container">#EFEDE8</color>
+    <color name="brand_on_secondary">#FFFFFF</color>
+    <color name="brand_on_secondary_container">#171717</color>
+
+    <!-- Warm Earth Ochre Tertiary -->
+    <color name="brand_tertiary">#9A6B38</color>
+    <color name="brand_tertiary_container">#F5EFE6</color>
+    <color name="brand_on_tertiary">#FFFFFF</color>
+
+    <!-- Pure Editorial Paper Surfaces (Light) -->
+    <color name="surface_background">#FFFFFF</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_variant">#F4F3EE</color>
+    <color name="surface_elevated">#FAFAF8</color>
+    <color name="text_primary">#171717</color>
+    <color name="text_secondary">#666560</color>
+    <color name="text_tertiary">#96948D</color>
+    <color name="divider_color">#EAE8E1</color>
+    <color name="card_stroke_light">#EAE8E1</color>
+
+    <!-- Matte Charcoal Surfaces (Dark) -->
+    <color name="dark_brand_primary">#8FC4B7</color>
+    <color name="dark_brand_toolbar">#121211</color>
+    <color name="dark_brand_on_primary">#0F2420</color>
+    <color name="dark_brand_primary_container">#1D332E</color>
+    <color name="dark_brand_on_primary_container">#D8ECE7</color>
+    <color name="dark_brand_secondary">#F2F1ED</color>
+    <color name="dark_brand_secondary_container">#242421</color>
+    <color name="dark_brand_on_secondary">#121211</color>
+    <color name="dark_brand_on_secondary_container">#F2F1ED</color>
+    <color name="dark_surface_background">#121211</color>
+    <color name="dark_surface_card">#1A1A18</color>
+    <color name="dark_surface_variant">#232320</color>
+    <color name="dark_text_primary">#F2F1ED</color>
+    <color name="dark_text_secondary">#9E9C95</color>
+    <color name="dark_divider_color">#2A2A26</color>
+
+    <!-- Muted Category Accent Dots (Understated, Editorial) -->
+    <color name="cat_nature_badge">#2B5B4E</color>
+    <color name="cat_cities_badge">#364968</color>
+    <color name="cat_culinary_badge">#9E563B</color>
+
+    <!-- Subtle Tinted Experience Tags -->
+    <color name="type_family_bg">#F2F1EC</color>
+    <color name="type_family_text">#4D4C47</color>
+    <color name="type_active_bg">#EDF3F0</color>
+    <color name="type_active_text">#235244</color>
+    <color name="type_cultural_bg">#F6EFEA</color>
+    <color name="type_cultural_text">#82462E</color>
+
+    <!-- Semantic / Minimal Controls -->
+    <color name="favorite_gold">#B88435</color>
+    <color name="favorite_inactive">#A8A69F</color>
+    <color name="danger_red">#B83B33</color>
+    <color name="danger_bg">#FCECEB</color>
+    <color name="toolbar_bg_color">#FFFFFF</color>
+    <color name="toolbar_text_color">#171717</color>
+    <color name="toolbar_tab_unselected">#82807A</color>
+    <color name="fab_bg_color">#171717</color>
+    <color name="fab_icon_color">#FFFFFF</color>
+    <color name="chip_selected_bg">#171717</color>
+    <color name="chip_selected_text">#FFFFFF</color>
+    <color name="chip_unselected_bg">#F4F3EE</color>
+    <color name="chip_unselected_text">#4A4945</color>
+    <color name="ink_button_bg">#171717</color>
+    <color name="ink_button_text">#FFFFFF</color>
+    <color name="drawer_header_bg">#F7F6F2</color>
+</resources>

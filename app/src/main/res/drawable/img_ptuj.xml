@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Soft afternoon sky -->
+    <path android:pathData="M0,0 H360 V172 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="172" android:type="linear">
+                <item android:color="#8EA2B5" android:offset="0.0" />
+                <item android:color="#ECE5D8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Vineyard hills -->
+    <path android:fillColor="#5B785A" android:pathData="M0,152 Q90,92 185,136 Q280,100 360,142 L360,180 L0,180 Z" />
+    <!-- Ptuj Castle -->
+    <path android:fillColor="#F6F3EC" android:pathData="M108,82 H252 V126 H108 Z" />
+    <path android:fillColor="#E3DFD6" android:pathData="M96,60 H122 V126 H96 Z M238,64 H262 V126 H238 Z" />
+    <path android:fillColor="#A95944" android:pathData="M92,60 L109,36 L126,60 Z M104,82 L180,58 L256,82 Z M234,64 L250,40 L266,64 Z" />
+    <path android:fillColor="#4E5861" android:pathData="M138,94 H146 V106 H138 Z M162,94 H170 V106 H162 Z M186,94 H194 V106 H186 Z M210,94 H218 V106 H210 Z" />
+    <!-- Old Town -->
+    <path android:fillColor="#EFE8DA" android:pathData="M34,136 H326 V176 H34 Z" />
+    <path android:fillColor="#B26249" android:pathData="M28,136 L68,114 L108,136 Z M102,136 L144,112 L186,136 Z M180,136 L222,114 L264,136 Z M258,136 L294,116 L332,136 Z" />
+    <path android:fillColor="#F7F4EE" android:pathData="M284,76 H302 V138 H284 Z" />
+    <path android:fillColor="#3E6B62" android:pathData="M281,76 Q293,50 305,76 Z" />
+    <!-- Drava River -->
+    <path android:pathData="M0,176 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="176" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#648394" android:offset="0.0" />
+                <item android:color="#395264" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#E2E8EB" android:fillAlpha="0.28" android:pathData="M62,198 H158 V201 H62 Z M208,214 H302 V217 H208 Z" />
+</vector>

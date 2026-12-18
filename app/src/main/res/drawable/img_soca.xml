@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Pale misty sky -->
+    <path android:pathData="M0,0 H360 V132 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="132" android:type="linear">
+                <item android:color="#BDCDD0" android:offset="0.0" />
+                <item android:color="#ECE9E1" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#6A7C82" android:pathData="M0,112 L64,48 L126,96 L188,38 L256,90 L314,52 L360,104 L360,140 L0,140 Z" />
+    <path android:fillColor="#F5F3EE" android:pathData="M188,38 L172,62 L185,57 L196,64 L205,56 Z" />
+    <path android:fillColor="#3A5F52" android:pathData="M0,98 Q92,66 176,118 Q268,70 360,98 L360,240 L0,240 Z" />
+    <path android:fillColor="#29483E" android:pathData="M0,134 Q84,106 156,144 Q254,104 360,138 L360,240 L0,240 Z" />
+    <!-- Pale limestone pebbles -->
+    <path android:fillColor="#E3DFD6" android:pathData="M158,122 C118,148 246,162 210,198 C182,224 118,232 90,240 L256,240 C282,216 288,180 232,152 C192,134 192,130 180,122 Z" />
+    <!-- Mineral emerald Soca river -->
+    <path android:pathData="M164,124 C132,148 238,164 202,198 C178,222 128,232 106,240 L240,240 C266,216 274,182 222,154 C186,136 186,132 176,124 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="124" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#6EAFA6" android:offset="0.0" />
+                <item android:color="#3E7C76" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#F4F2EC" android:fillAlpha="0.55" android:pathData="M168,146 Q188,152 198,162 Q182,157 168,146 Z M184,186 Q206,196 194,208 Q190,198 184,186 Z" />
+    <!-- Timber suspension bridge -->
+    <path android:strokeColor="#6E4E37" android:strokeWidth="3" android:pathData="M88,148 Q180,174 272,148" />
+    <path android:strokeColor="#D9C7A7" android:strokeWidth="1.5" android:pathData="M88,136 Q180,162 272,136" />
+    <path android:fillColor="#6E4E37" android:pathData="M84,130 H92 V160 H84 Z M268,130 H276 V160 H268 Z" />
+</vector>

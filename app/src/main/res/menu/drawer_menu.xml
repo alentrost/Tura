@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/nav_home" />
+        <item
+            android:id="@+id/nav_favorites"
+            android:icon="@drawable/ic_star_filled"
+            android:title="@string/nav_favorites" />
+    </group>
+
+    <item android:title="@string/nav_group_categories">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_cat_nature"
+                    android:icon="@drawable/ic_nature"
+                    android:title="@string/cat_nature" />
+                <item
+                    android:id="@+id/nav_cat_cities"
+                    android:icon="@drawable/ic_city"
+                    android:title="@string/cat_cities" />
+                <item
+                    android:id="@+id/nav_cat_culinary"
+                    android:icon="@drawable/ic_culinary"
+                    android:title="@string/cat_culinary" />
+            </group>
+        </menu>
+    </item>
+
+    <item android:title="@string/nav_group_other">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/ic_settings"
+                android:title="@string/nav_settings" />
+            <item
+                android:id="@+id/nav_share_app"
+                android:icon="@drawable/ic_share"
+                android:title="@string/nav_share_app" />
+            <item
+                android:id="@+id/nav_about"
+                android:icon="@drawable/ic_info"
+                android:title="@string/nav_about" />
+        </menu>
+    </item>
+
+</menu>

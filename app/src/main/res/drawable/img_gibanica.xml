@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Warm wheat-parchment backdrop -->
+    <path android:pathData="M0,0 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#E5DAC8" android:offset="0.0" />
+                <item android:color="#C7B293" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FBF9F5" android:pathData="M56,184 Q180,218 304,184 Q180,156 56,184 Z" />
+    <!-- Prekmurska Gibanica (artisanal muted layers) -->
+    <path android:fillColor="#8C5B36" android:pathData="M98,164 H262 V176 H98 Z" />
+    <path android:fillColor="#34383F" android:pathData="M100,150 H260 V164 H100 Z" />
+    <path android:fillColor="#F5EED8" android:pathData="M100,136 H260 V150 H100 Z" />
+    <path android:fillColor="#A47449" android:pathData="M100,122 H260 V136 H100 Z" />
+    <path android:fillColor="#E3C47D" android:pathData="M100,108 H260 V122 H100 Z" />
+    <path android:fillColor="#444850" android:pathData="M100,96 H260 V108 H100 Z" />
+    <path android:fillColor="#F8F3E4" android:pathData="M100,84 H260 V96 H100 Z" />
+    <path android:fillColor="#B67C46" android:pathData="M96,64 H264 V84 H96 Z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.78" android:pathData="M108,69 H252 V73 H108 Z" />
+    <path android:fillColor="#A44A3F" android:pathData="M180,55 A7,7 0 1,1 179.99,55 Z" />
+</vector>
