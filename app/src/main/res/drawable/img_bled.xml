@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Muted alpine mist sky -->
+    <path android:pathData="M0,0 H360 V155 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="155" android:type="linear">
+                <item android:color="#C7D7D4" android:offset="0.0" />
+                <item android:color="#EAE6DC" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Pale morning sun -->
+    <path android:fillColor="#DFC496" android:pathData="M276,56 A18,18 0 1,1 275.99,56 Z" />
+    <!-- Layered alpine ridges -->
+    <path android:fillColor="#8DA3A0" android:pathData="M0,146 L68,78 L128,118 L194,64 L264,116 L326,82 L360,118 L360,156 L0,156 Z" />
+    <path android:fillColor="#F4F2EC" android:fillAlpha="0.8" android:pathData="M194,64 L174,88 L189,83 L199,91 L212,82 Z" />
+    <path android:fillColor="#4E6E68" android:pathData="M0,154 Q88,108 168,144 Q260,110 360,142 L360,160 L0,160 Z" />
+    <!-- Bled Castle on left cliff -->
+    <path android:fillColor="#2D3D3A" android:pathData="M0,114 L46,96 L78,154 L0,154 Z" />
+    <path android:fillColor="#F5F3EE" android:pathData="M20,78 H50 V100 H20 Z M26,64 H35 V80 H26 Z" />
+    <path android:fillColor="#A95944" android:pathData="M18,78 L35,68 L52,78 Z M24,64 L30.5,54 L37,64 Z" />
+    <!-- Still mineral lake -->
+    <path android:pathData="M0,150 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="150" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#5E8F88" android:offset="0.0" />
+                <item android:color="#2E544E" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Subtle ripples -->
+    <path android:fillColor="#D9E5E2" android:fillAlpha="0.28" android:pathData="M242,174 H310 V176 H242 Z M52,198 H134 V200 H52 Z M168,214 H246 V216 H168 Z" />
+    <!-- Bled Island & Church -->
+    <path android:fillColor="#274740" android:pathData="M142,164 Q194,132 246,164 Z" />
+    <path android:fillColor="#F7F5F0" android:pathData="M184,124 H206 V148 H184 Z M191,104 H199 V128 H191 Z" />
+    <path android:fillColor="#A95944" android:pathData="M181,124 L195,116 L209,124 Z M189,104 L195,89 L201,104 Z" />
+    <!-- Pletna boat -->
+    <path android:fillColor="#4A3428" android:pathData="M94,192 L130,192 L124,199 L100,199 Z" />
+    <path android:fillColor="#EAE3D2" android:pathData="M101,182 H123 V191 H101 Z" />
+    <path android:fillColor="#B66F4D" android:pathData="M99,182 L112,177 L125,182 Z" />
+</vector>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Warm stone linen backdrop -->
+    <path android:pathData="M0,0 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#DED5C8" android:offset="0.0" />
+                <item android:color="#C3B39F" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Walnut serving board -->
+    <path android:fillColor="#8C6344" android:pathData="M48,88 H292 Q308,88 308,104 V174 Q308,190 292,190 H48 Q32,190 32,174 V104 Q32,88 48,88 Z" />
+    <path android:fillColor="#734F35" android:pathData="M48,96 H292 Q300,96 300,104 V174 Q300,182 292,182 H48 Q40,182 40,174 V104 Q40,96 48,96 Z" />
+    <path android:fillColor="#8C6344" android:pathData="M306,126 H334 Q342,126 342,138 V142 Q342,154 334,154 H306 Z" />
+    <!-- Smoked Kranjska Klobasa -->
+    <path android:fillColor="#A44D3A" android:pathData="M78,112 H198 Q214,112 214,128 Q214,144 198,144 H78 Q62,144 62,128 Q62,112 78,112 Z" />
+    <path android:fillColor="#8C3E2D" android:pathData="M86,144 H206 Q222,144 222,160 Q222,176 206,176 H86 Q70,176 70,160 Q70,144 86,144 Z" />
+    <path android:fillColor="#D49583" android:fillAlpha="0.35" android:pathData="M84,118 H190 V123 H84 Z M92,150 H198 V155 H92 Z" />
+    <!-- Wooden skewer -->
+    <path android:fillColor="#E5D1A8" android:pathData="M60,98 L66,98 L82,182 L76,182 Z" />
+    <!-- Mustard & horseradish bowls -->
+    <path android:fillColor="#F7F4EE" android:pathData="M242,122 A22,17 0 1,1 241.99,122 Z" />
+    <path android:fillColor="#CFA44B" android:pathData="M246,124 A16,11 0 1,1 245.99,124 Z" />
+    <path android:fillColor="#F7F4EE" android:pathData="M236,160 A20,15 0 1,1 235.99,160 Z" />
+    <path android:fillColor="#ECE6D5" android:pathData="M240,162 A14,9 0 1,1 239.99,162 Z" />
+</vector>

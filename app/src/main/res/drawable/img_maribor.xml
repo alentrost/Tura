@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Soft twilight sky -->
+    <path android:pathData="M0,0 H360 V172 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="172" android:type="linear">
+                <item android:color="#535D75" android:offset="0.0" />
+                <item android:color="#9C9BA3" android:offset="0.55" />
+                <item android:color="#E2CBAE" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Pohorje hills -->
+    <path android:fillColor="#405B49" android:pathData="M0,144 Q95,86 190,126 Q278,92 360,132 L360,176 L0,176 Z" />
+    <!-- Old Vine House on Lent -->
+    <path android:fillColor="#F5F0E6" android:pathData="M42,106 H168 V170 H42 Z" />
+    <path android:fillColor="#A25440" android:pathData="M34,106 L105,72 L176,106 Z" />
+    <!-- 400-year-old Grapevine -->
+    <path android:fillColor="#3A634A" android:pathData="M56,170 Q64,136 82,132 Q106,125 134,130 Q154,132 158,120 Q144,114 116,118 Q84,114 64,126 Q52,140 50,170 Z" />
+    <path android:fillColor="#5B3F5E" android:pathData="M78,140 A4,4 0 1,1 77.99,140 Z M106,136 A4,4 0 1,1 105.99,136 Z M136,138 A4,4 0 1,1 135.99,138 Z" />
+    <path android:fillColor="#D9B77A" android:pathData="M68,114 H80 V128 H68 Z M98,114 H110 V128 H98 Z M128,114 H140 V128 H128 Z" />
+    <!-- Water Tower & Old Bridge -->
+    <path android:fillColor="#E3DFD6" android:pathData="M214,102 H254 V170 H214 Z" />
+    <path android:fillColor="#944B3A" android:pathData="M208,102 L234,76 L260,102 Z" />
+    <path android:strokeColor="#D5D2CA" android:strokeWidth="4" android:pathData="M254,170 Q306,118 360,170" />
+    <path android:fillColor="#A6A39B" android:pathData="M250,166 H360 V174 H250 Z" />
+    <!-- Drava River -->
+    <path android:pathData="M0,170 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="170" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#597585" android:offset="0.0" />
+                <item android:color="#314552" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#EFE1C6" android:fillAlpha="0.28" android:pathData="M62,194 H148 V197 H62 Z M222,210 H316 V213 H222 Z" />
+</vector>

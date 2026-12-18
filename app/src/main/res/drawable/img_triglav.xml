@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Warm alpine dusk sky -->
+    <path android:pathData="M0,0 H360 V170 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="170" android:type="linear">
+                <item android:color="#2E3B4E" android:offset="0.0" />
+                <item android:color="#6F7482" android:offset="0.48" />
+                <item android:color="#D6A986" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#EFE3CE" android:pathData="M86,68 A16,16 0 1,1 85.99,68 Z" />
+    <!-- Iconic Triglav peaks -->
+    <path android:fillColor="#36424F" android:pathData="M0,186 L68,104 L118,134 L180,48 L244,130 L292,98 L360,178 L360,240 L0,240 Z" />
+    <path android:fillColor="#EAE7DF" android:fillAlpha="0.88" android:pathData="M180,48 L154,90 L170,80 L182,94 L194,81 L207,92 Z" />
+    <path android:fillColor="#CFD4D9" android:fillAlpha="0.7" android:pathData="M68,104 L52,126 L67,120 L79,130 Z M292,98 L276,120 L291,114 L306,122 Z" />
+    <!-- Aljazev stolp -->
+    <path android:fillColor="#F2EFE9" android:pathData="M177,38 H183 V49 H177 Z" />
+    <path android:fillColor="#A95944" android:pathData="M176,38 L180,32 L184,38 Z" />
+    <!-- Mist & quiet pine ridge -->
+    <path android:fillColor="#D9D5CC" android:fillAlpha="0.24" android:pathData="M0,176 Q100,156 190,178 Q280,158 360,176 L360,210 L0,210 Z" />
+    <path android:fillColor="#243D37" android:pathData="M0,198 L26,166 L52,196 L78,162 L106,198 L136,172 L166,202 L198,166 L230,202 L262,170 L296,198 L328,164 L360,194 L360,240 L0,240 Z" />
+    <path android:fillColor="#182B27" android:pathData="M0,218 L34,188 L70,220 L108,192 L148,222 L190,194 L234,220 L278,190 L322,220 L360,196 L360,240 L0,240 Z" />
+</vector>

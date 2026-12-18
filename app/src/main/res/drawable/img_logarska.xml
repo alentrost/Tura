@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Crisp pale alpine sky -->
+    <path android:pathData="M0,0 H360 V155 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="155" android:type="linear">
+                <item android:color="#C7D6D8" android:offset="0.0" />
+                <item android:color="#F0ECE2" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#54636D" android:pathData="M0,152 L44,68 L94,106 L156,44 L216,96 L272,36 L332,84 L360,60 L360,168 L0,168 Z" />
+    <path android:fillColor="#74848E" android:pathData="M216,96 L272,36 L306,100 L248,164 L194,164 Z" />
+    <!-- Slap Rinka waterfall -->
+    <path android:fillColor="#E9F0EF" android:pathData="M266,68 H276 L282,166 H260 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M269,68 H273 L276,164 H266 Z" />
+    <path android:fillColor="#F5F3EE" android:fillAlpha="0.6" android:pathData="M248,166 A24,11 0 1,1 247.99,166 Z" />
+    <!-- Muted sage meadow -->
+    <path android:pathData="M0,152 Q110,136 220,160 Q290,150 360,162 L360,240 L0,240 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="146" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#648A68" android:offset="0.0" />
+                <item android:color="#33533C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#EAE2CE" android:fillAlpha="0.7" android:pathData="M148,240 C162,210 218,198 236,174 L244,174 C228,202 184,216 178,240 Z" />
+    <!-- Traditional wooden Kozolec -->
+    <path android:fillColor="#634532" android:pathData="M56,174 H116 V178 H56 Z M62,178 H66 V210 H62 Z M84,178 H88 V210 H84 Z M106,178 H110 V210 H106 Z" />
+    <path android:fillColor="#966142" android:pathData="M50,174 L86,154 L122,174 Z" />
+    <path android:fillColor="#B38258" android:pathData="M66,186 H106 V189 H66 Z M66,195 H106 V198 H66 Z" />
+</vector>

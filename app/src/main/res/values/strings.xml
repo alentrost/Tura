@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity -->
+    <string name="app_name">Tura</string>
+    <string name="app_subtitle">Turistični vodnik po Sloveniji</string>
+    <string name="app_home_description">Odkrijte najlepše kotičke Slovenije – od smaragdnih alpskih rek in srednjeveških mest do pristnih domačih specialitet.</string>
+    <string name="app_version_label">Različica 1.0 • Naloga 8</string>
+    <string name="app_author_label">Avtor: Študent – Razvoj mobilnih aplikacij</string>
+    <string name="app_about_description">Tura je celovita mobilna aplikacija za prikaz uporabniške navigacije v sistemu Android: predal, zavihki, vrtiljak, Master/Detail, kontekstni meni, meni z možnostmi, iskanje, filtriranje, SQLite in nastavitve.</string>
+    <string name="about_badge_nav">Navigacija</string>
+    <string name="about_badge_sqlite">SQLite</string>
+    <string name="about_badge_m3">Material 3</string>
+    <string name="about_badge_tablet">Master/Detail</string>
+
+    <!-- Activity titles -->
+    <string name="title_home">Domov</string>
+    <string name="title_categories">Kategorije</string>
+    <string name="title_favorites">Priljubljeno</string>
+    <string name="title_detail">Podrobnosti destinacije</string>
+    <string name="title_add_item">Dodaj destinacijo</string>
+    <string name="title_edit_item">Uredi destinacijo</string>
+    <string name="title_settings">Nastavitve</string>
+    <string name="title_about">O aplikaciji</string>
+
+    <!-- Categories / Tabs -->
+    <string name="cat_nature">Narava in gore</string>
+    <string name="cat_cities">Mesta in kultura</string>
+    <string name="cat_culinary">Kulinarika</string>
+    <string name="tab_nature">Narava</string>
+    <string name="tab_cities">Mesta</string>
+    <string name="tab_culinary">Kulinarika</string>
+    <string name="cat_all">Vse kategorije</string>
+    <string name="cat_nature_short">Alpska jezera, jame in smaragdne doline</string>
+    <string name="cat_cities_short">Stara mestna jedra, gradovi in obala</string>
+    <string name="cat_culinary_short">Zaščitene tradicionalne slovenske jedi</string>
+
+    <!-- Navigation Drawer -->
+    <string name="nav_drawer_open">Odpri navigacijski predal</string>
+    <string name="nav_drawer_close">Zapri navigacijski predal</string>
+    <string name="nav_group_categories">Kategorije</string>
+    <string name="nav_group_other">Aplikacija</string>
+    <string name="nav_home">Domov</string>
+    <string name="nav_favorites">Priljubljeno</string>
+    <string name="nav_settings">Nastavitve</string>
+    <string name="nav_share_app">Deli aplikacijo</string>
+    <string name="nav_about">O aplikaciji</string>
+    <string name="nav_header_logo_desc">Logotip aplikacije</string>
+    <string name="nav_header_stats_format">%1$d destinacij  •  %2$d priljubljenih</string>
+
+    <!-- Home Screen -->
+    <string name="home_kicker">TURA  ·  SLOVENIJA</string>
+    <string name="home_headline">Odkrijte Slovenijo</string>
+    <string name="home_stats_line_format">%1$d krajev  ·  %2$d shranjenih  ·  ★ %3$.1f</string>
+    <string name="home_browse_categories">Kategorije</string>
+    <string name="home_featured_title">Izbrano</string>
+    <string name="home_featured_subtitle">Uredniški izbor najlepših destinacij</string>
+    <string name="home_featured_see_all">Prikaži vse</string>
+    <string name="home_search_results">Rezultati iskanja</string>
+    <string name="home_items_count_format">%1$02d</string>
+    <string name="home_stat_destinations">Destinacij</string>
+    <string name="home_stat_favorites">Priljubljenih</string>
+    <string name="home_stat_avg_rating">Povpr. ocena</string>
+    <string name="home_random_pick">Naključni predlog</string>
+    <string name="home_chevron_desc">Odpri kategorijo</string>
+
+    <!-- Options Menu -->
+    <string name="menu_search">Iskanje</string>
+    <string name="menu_search_hint">Išči po naslovu, lokaciji ali opisu…</string>
+    <string name="menu_view_grid">Mrežni prikaz</string>
+    <string name="menu_view_list">Seznamski prikaz</string>
+    <string name="menu_sort">Razvrsti</string>
+    <string name="menu_filter">Filtriraj</string>
+    <string name="menu_add">Dodaj element</string>
+    <string name="menu_settings">Nastavitve</string>
+    <string name="menu_about">O aplikaciji</string>
+
+    <!-- Context Menu -->
+    <string name="context_menu_header">Možnosti elementa</string>
+    <string name="context_edit">Uredi</string>
+    <string name="context_share">Deli</string>
+    <string name="context_delete">Izbriši</string>
+    <string name="context_favorite">Priljubljeno</string>
+    <string name="context_favorite_add">Dodaj med priljubljene</string>
+    <string name="context_favorite_remove">Odstrani iz priljubljenih</string>
+    <string name="context_copy">Kopiraj</string>
+
+    <!-- Sort & Filter -->
+    <string name="sort_dialog_title">Razvrščanje elementov</string>
+    <string name="sort_title_asc">Naslov (A–Ž)</string>
+    <string name="sort_title_desc">Naslov (Ž–A)</string>
+    <string name="sort_rating_desc">Ocena (najvišja najprej)</string>
+    <string name="sort_rating_asc">Ocena (najnižja najprej)</string>
+    <string name="sort_short_title_asc">A–Ž</string>
+    <string name="sort_short_title_desc">Ž–A</string>
+    <string name="sort_short_rating_desc">Ocena ↓</string>
+    <string name="sort_short_rating_asc">Ocena ↑</string>
+    <string name="filter_dialog_title">Filtriranje vsebin</string>
+    <string name="filter_favorites_only">Samo priljubljeni</string>
+    <string name="filter_category_label">Kategorija</string>
+    <string name="filter_experience_label">Tip doživetja</string>
+    <string name="filter_chip_all">Vsi</string>
+    <string name="filter_apply">Uporabi filtre</string>
+    <string name="filter_reset">Ponastavi</string>
+    <string name="filter_active_favorites">Filter: samo priljubljeni</string>
+    <string name="filter_active_search">Iskanje: \"%1$s\"</string>
+    <string name="btn_reset_filters">Ponastavi filtre</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_location_label">Lokacija</string>
+    <string name="detail_type_label">Tip doživetja</string>
+    <string name="detail_rating_label">Ocena</string>
+    <string name="detail_category_label">Kategorija</string>
+    <string name="detail_featured_badge">Izpostavljeno</string>
+    <string name="detail_description_heading">Podrobnejši opis</string>
+    <string name="detail_context_hint">Pridržite opis ali kliknite meni za dodatne možnosti (Uredi, Deli, Priljubljeno, Kopiraj, Izbriši).</string>
+    <string name="detail_open_context_btn">Kontekstni meni</string>
+    <string name="detail_related_heading">Podobne destinacije</string>
+    <string name="detail_select_prompt">Izberite destinacijo na levi za ogled podrobnosti.</string>
+    <string name="detail_image_desc">Ilustracija destinacije</string>
+    <string name="detail_rating_format">%.1f / 5.0</string>
+
+    <!-- Form Screen -->
+    <string name="form_section_basic">Osnovni podatki</string>
+    <string name="form_section_visual">Kategorija in ilustracija</string>
+    <string name="form_section_desc">Opis vsebine</string>
+    <string name="form_section_meta">Ocena in oznake</string>
+    <string name="form_artwork_label">Izberi ilustracijo</string>
+    <string name="form_title_hint">Naslov *</string>
+    <string name="form_subtitle_hint">Podnaslov *</string>
+    <string name="form_category_label">Kategorija *</string>
+    <string name="form_location_hint">Lokacija / regija *</string>
+    <string name="form_short_desc_hint">Krajši opis *</string>
+    <string name="form_long_desc_hint">Daljši opis *</string>
+    <string name="form_experience_type_label">Tip doživetja</string>
+    <string name="type_family">Družinsko</string>
+    <string name="type_active">Aktivno</string>
+    <string name="type_cultural">Kulturno</string>
+    <string name="form_rating_label">Ocena (1.0 – 5.0)</string>
+    <string name="form_favorite_checkbox">Označi kot priljubljeno</string>
+    <string name="form_featured_checkbox">Prikaži v izpostavljenem vrtiljaku</string>
+    <string name="btn_save">Shrani</string>
+    <string name="btn_cancel">Prekliči</string>
+    <string name="btn_delete">Izbriši</string>
+    <string name="btn_undo">Razveljavi</string>
+    <string name="btn_close">Zapri</string>
+    <string name="fab_add_text">Dodaj</string>
+    <string name="fab_add_desc">Dodaj nov element</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_preview_title">Predogled videza</string>
+    <string name="settings_preview_sample_title">Blejsko jezero</string>
+    <string name="settings_preview_sample_desc">Slikovito ledeniško jezero z otokom in gradom – tako se prikazujejo kartice z vašimi nastavitvami.</string>
+    <string name="settings_theme_title">Tema aplikacije</string>
+    <string name="settings_theme_system">Sistemska</string>
+    <string name="settings_theme_light">Svetla tema</string>
+    <string name="settings_theme_dark">Temna tema</string>
+    <string name="settings_font_title">Velikost pisave</string>
+    <string name="settings_font_small">Majhna</string>
+    <string name="settings_font_normal">Običajna</string>
+    <string name="settings_font_large">Velika</string>
+    <string name="settings_view_title">Privzeti način prikaza</string>
+    <string name="settings_view_list">Navpični seznam (List View)</string>
+    <string name="settings_view_grid">Mrežni prikaz (Grid View)</string>
+    <string name="settings_sort_title">Privzeto razvrščanje</string>
+    <string name="settings_save_btn">Shrani nastavitve</string>
+    <string name="settings_reset_btn">Ponastavi privzeto</string>
+    <string name="settings_saved_msg">Nastavitve so bile uspešno shranjene.</string>
+    <string name="settings_reset_msg">Nastavitve so ponastavljene na privzete vrednosti.</string>
+
+    <!-- Dialogs & Messages -->
+    <string name="delete_dialog_title">Brisanje elementa</string>
+    <string name="delete_dialog_message">Ali ste prepričani, da želite izbrisati \"%1$s\"?</string>
+    <string name="msg_item_added">Element \"%1$s\" je bil dodan.</string>
+    <string name="msg_item_updated">Spremembe za \"%1$s\" so shranjene.</string>
+    <string name="msg_item_deleted">Element \"%1$s\" je bil izbrisan.</string>
+    <string name="msg_item_restored">Element \"%1$s\" je bil obnovljen.</string>
+    <string name="msg_favorite_added">Dodano med priljubljene: %1$s</string>
+    <string name="msg_favorite_removed">Odstranjeno iz priljubljenih: %1$s</string>
+    <string name="msg_copied">Kopirano v odložišče: %1$s</string>
+    <string name="msg_view_switched_grid">Preklopljeno na mrežni prikaz.</string>
+    <string name="msg_view_switched_list">Preklopljeno na seznamski prikaz.</string>
+    <string name="msg_sort_applied">Razvrščeno: %1$s</string>
+    <string name="msg_validation_error">Prosimo, izpolnite vsa obvezna polja.</string>
+    <string name="err_required_field">To polje je obvezno.</string>
+    <string name="empty_category_title">Ni zadetkov</string>
+    <string name="empty_category_list">V tej kategoriji ni ujemajočih se destinacij za izbrane filtre.</string>
+    <string name="empty_favorites_title">Še ni priljubljenih</string>
+    <string name="empty_favorites_list">Pridržite element ali kliknite zvezdico, da ga dodate med priljubljene.</string>
+    <string name="share_chooser_title">Deli prek aplikacije</string>
+    <string name="share_app_text">Preizkusi aplikacijo Tura – Turistični vodnik po Sloveniji! Odkrij naravne bisere, zgodovinska mesta in kulinariko.</string>
+    <string name="share_item_template">%1$s (%2$s)\nLokacija: %3$s | Ocena: %4$.1f/5.0\n\n%5$s</string>
+    <string name="clipboard_label">Tura element</string>
+    <string name="favorite_toggle_desc">Preklopi priljubljeno</string>
+    <string name="item_image_desc">Slika elementa</string>
+    <string name="bottom_sheet_handle_desc">Ročaj spodnjega okna</string>
+</resources>

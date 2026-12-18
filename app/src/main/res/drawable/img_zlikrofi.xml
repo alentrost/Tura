@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Warm terracotta-clay studio backdrop -->
+    <path android:pathData="M0,0 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#D9C7B4" android:offset="0.0" />
+                <item android:color="#B4967E" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Matte stoneware bowl -->
+    <path android:fillColor="#DFDBD3" android:pathData="M62,140 H298 Q284,206 180,206 Q76,206 62,140 Z" />
+    <path android:fillColor="#F7F5F0" android:pathData="M62,140 Q180,170 298,140 Q180,114 62,140 Z" />
+    <!-- Rich savory bakalca -->
+    <path android:fillColor="#874832" android:pathData="M82,140 Q180,164 278,140 Q180,120 82,140 Z" />
+    <!-- Signature hat-shaped Idrijski Zlikrofi -->
+    <path android:fillColor="#E9D6A9" android:pathData="M102,134 Q128,102 154,134 Q128,146 102,134 Z" />
+    <path android:fillColor="#F5EBD2" android:pathData="M114,125 Q128,106 142,125 Z" />
+    <path android:fillColor="#E9D6A9" android:pathData="M154,122 Q184,88 214,122 Q184,136 154,122 Z" />
+    <path android:fillColor="#F5EBD2" android:pathData="M168,112 Q184,92 200,112 Z" />
+    <path android:fillColor="#E9D6A9" android:pathData="M204,134 Q232,102 260,134 Q232,146 204,134 Z" />
+    <path android:fillColor="#F5EBD2" android:pathData="M218,125 Q232,106 246,125 Z" />
+    <path android:fillColor="#DFC690" android:pathData="M138,148 Q174,118 210,148 Q174,160 138,148 Z" />
+    <path android:fillColor="#4E7356" android:pathData="M162,126 Q172,115 182,124 Q172,132 162,126 Z M194,138 Q206,128 212,140 Q202,146 194,138 Z" />
+    <path android:strokeColor="#F7F5F0" android:strokeAlpha="0.55" android:strokeWidth="2.2" android:pathData="M148,88 Q142,72 150,58 M182,78 Q176,62 184,48 M216,88 Q210,72 218,58" />
+</vector>

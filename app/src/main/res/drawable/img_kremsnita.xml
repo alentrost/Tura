@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Warm cafe parchment studio backdrop -->
+    <path android:pathData="M0,0 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#E8DFD1" android:offset="0.0" />
+                <item android:color="#D2C2AB" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Tabletop shadow band -->
+    <path android:fillColor="#BFA98D" android:pathData="M0,170 H360 V240 H0 Z" />
+    <!-- Espresso cup -->
+    <path android:fillColor="#F8F6F1" android:pathData="M268,112 H308 V150 Q308,162 288,162 Q268,162 268,150 Z" />
+    <path android:strokeColor="#F8F6F1" android:strokeWidth="4" android:pathData="M308,120 Q320,120 320,134 Q320,146 308,146" />
+    <!-- Ceramic plate -->
+    <path android:fillColor="#DDD6CA" android:pathData="M56,184 Q168,214 280,184 Q168,162 56,184 Z" />
+    <path android:fillColor="#FBF9F5" android:pathData="M64,178 Q168,206 272,178 Q168,156 64,178 Z" />
+    <!-- Blejska Kremsnita (refined bakery tones) -->
+    <path android:fillColor="#A67647" android:pathData="M104,158 H232 V174 H104 Z" />
+    <path android:fillColor="#EED68C" android:pathData="M106,116 H230 V158 H106 Z" />
+    <path android:fillColor="#F5E4A8" android:pathData="M106,116 H168 V158 H106 Z" />
+    <path android:fillColor="#FCFBF8" android:pathData="M106,84 H230 V116 H106 Z" />
+    <path android:fillColor="#EFECE4" android:pathData="M168,84 H230 V116 H168 Z" />
+    <path android:fillColor="#BD8852" android:pathData="M100,66 H236 V84 H100 Z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.85" android:pathData="M112,70 H224 V74 H112 Z" />
+    <!-- Subtle sage mint leaf -->
+    <path android:fillColor="#4E7A5F" android:pathData="M196,66 Q204,48 220,53 Q214,68 196,66 Z" />
+</vector>

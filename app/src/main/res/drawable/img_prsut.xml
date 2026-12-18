@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Muted burgundy-stone Karst cellar -->
+    <path android:pathData="M0,0 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:centerX="180" android:centerY="110" android:gradientRadius="220" android:type="radial">
+                <item android:color="#61333B" android:offset="0.0" />
+                <item android:color="#3D2227" android:offset="0.6" />
+                <item android:color="#241B1C" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#2D2624" android:fillAlpha="0.52" android:pathData="M0,0 H360 V240 H322 Q314,44 180,44 Q46,44 38,240 H0 Z" />
+    <path android:fillColor="#7B563E" android:pathData="M48,164 Q142,202 236,164 Q142,134 48,164 Z" />
+    <!-- Karst Prsut slices -->
+    <path android:fillColor="#9A434B" android:pathData="M72,144 Q108,120 144,138 Q138,164 96,166 Z" />
+    <path android:fillColor="#EBDDD8" android:pathData="M72,144 Q108,120 144,138 L140,145 Q108,129 76,149 Z" />
+    <path android:fillColor="#82343C" android:pathData="M114,154 Q156,130 198,150 Q188,176 136,174 Z" />
+    <path android:fillColor="#F2E8E4" android:pathData="M114,154 Q156,130 198,150 L193,157 Q156,139 119,160 Z" />
+    <path android:fillColor="#6A7C4A" android:pathData="M196,174 A7,5 0 1,1 195.99,174 Z M212,166 A7,5 0 1,1 211.99,166 Z" />
+    <!-- Teran wine glass -->
+    <path android:fillColor="#F5F2EC" android:fillAlpha="0.2" android:pathData="M242,56 H300 L292,118 Q271,140 250,118 Z" />
+    <path android:fillColor="#7A2434" android:pathData="M247,84 H295 L290,116 Q271,134 252,116 Z" />
+    <path android:fillColor="#A63F50" android:fillAlpha="0.5" android:pathData="M250,84 Q271,90 292,84 Q271,78 250,84 Z" />
+    <path android:fillColor="#DFDBD3" android:fillAlpha="0.75" android:pathData="M269,130 H273 V184 H269 Z M250,182 H292 V188 H250 Z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.4" android:pathData="M254,64 H258 V106 H254 Z" />
+</vector>

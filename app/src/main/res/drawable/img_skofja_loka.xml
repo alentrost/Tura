@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+    <!-- Pale sage-cream sky -->
+    <path android:pathData="M0,0 H360 V172 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="0" android:endX="180" android:endY="172" android:type="linear">
+                <item android:color="#B2C7C2" android:offset="0.0" />
+                <item android:color="#ECE6DA" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#3A5B4E" android:pathData="M56,152 Q180,64 304,152 Z" />
+    <!-- Loski grad -->
+    <path android:fillColor="#F5F2EB" android:pathData="M148,66 H212 V104 H148 Z" />
+    <path android:fillColor="#A95944" android:pathData="M144,66 L180,44 L216,66 Z" />
+    <!-- Muted burgher houses -->
+    <path android:fillColor="#EBDCC1" android:pathData="M24,126 H76 V176 H24 Z" />
+    <path android:fillColor="#DFC2B4" android:pathData="M76,116 H126 V176 H76 Z" />
+    <path android:fillColor="#CADAD2" android:pathData="M234,118 H286 V176 H234 Z" />
+    <path android:fillColor="#D9D5DC" android:pathData="M286,128 H338 V176 H286 Z" />
+    <path android:fillColor="#9B523F" android:pathData="M20,126 L50,104 L80,126 Z M72,116 L101,94 L130,116 Z M230,118 L260,96 L290,118 Z M282,128 L312,106 L342,128 Z" />
+    <!-- River -->
+    <path android:pathData="M0,176 H360 V240 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="180" android:startY="176" android:endX="180" android:endY="240" android:type="linear">
+                <item android:color="#537D76" android:offset="0.0" />
+                <item android:color="#2E4E49" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Kamniti most -->
+    <path android:fillColor="#DBD6CC" android:pathData="M108,164 Q180,132 252,164 V196 H228 A48,30 0 0,0 132,196 H108 Z" />
+    <path android:fillColor="#BDB7AC" android:pathData="M108,162 Q180,128 252,162 V168 Q180,136 108,168 Z" />
+    <path android:fillColor="#D9E6E2" android:fillAlpha="0.28" android:pathData="M142,210 H218 V213 H142 Z M156,224 H204 V226 H156 Z" />
+</vector>
